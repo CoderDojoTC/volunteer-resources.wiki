@@ -1,5 +1,5 @@
 # Thank you for signing up as an event coordinator!
-Your support is so important, thank you for coming today. We rely on you to help ensure the event runs smoothly. Below are some typical processes to help you with the event set up and check in process. 
+Your support is so important, thank you for volunteering to help as a coordinator. We rely on you to help ensure the event runs smoothly. Below are some typical processes to help you with the event set up and check in process. 
 
 ## Arrival 
 Event volunteers arrive at the University of Minnesota at 12:30 p.m. to help set up for check in which begins on event day at 1 p.m. Mentors and children of mentors can enter the room for set up, but students should be asked to wait until 1:20 p.m. to enter the room. They can wait outside and you can let them know when it’s time.  
